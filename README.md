@@ -56,6 +56,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [0015-3sum](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0036-valid-sudoku) |
@@ -254,6 +255,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [0015-3sum](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0142-linked-list-cycle-ii) |
