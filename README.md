@@ -242,6 +242,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [3227-vowels-game-in-a-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3227-vowels-game-in-a-string) |
 | [3271-hash-divided-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3271-hash-divided-string) |
 | [3597-partition-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3597-partition-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -270,6 +271,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [2109-adding-spaces-to-a-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/2109-adding-spaces-to-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [3884-first-matching-character-from-both-ends](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
