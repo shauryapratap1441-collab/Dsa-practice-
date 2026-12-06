@@ -1,6 +1,6 @@
 class Solution {
     public ListNode reverseBetween(ListNode head, int left, int right) {
-        if(head.next==null||head==null||left==right) return head;
+        if(head==null||head.next==null||left==right) return head;
         ListNode dummy=new ListNode(-1);
         dummy.next=head;
         ListNode prev=dummy;
