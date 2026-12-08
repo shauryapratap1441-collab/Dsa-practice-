@@ -71,6 +71,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [0189-rotate-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0219-contains-duplicate-ii) |
 | [0260-single-number-iii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0260-single-number-iii) |
+| [0283-move-zeroes](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0495-teemo-attacking](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0495-teemo-attacking) |
@@ -262,6 +263,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [0142-linked-list-cycle-ii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0680-valid-palindrome-ii) |
 | [0917-reverse-only-letters](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/0917-reverse-only-letters) |
