@@ -6,8 +6,7 @@ class Solution {
             if(k!=nums[i])
             {
                 k=nums[i];
-                nums[count]=nums[i];
-                count++;
+                nums[count++]=nums[i];
             }
         }
         return count;
