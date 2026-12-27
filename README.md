@@ -197,6 +197,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3895-count-digit-appearances) |
 | [3959-check-good-integer](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3959-check-good-integer) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/4034-minimum-bishop-moves-to-reach-target) |
@@ -244,6 +245,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [3271-hash-divided-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3271-hash-divided-string) |
 | [3597-partition-string](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3597-partition-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -356,6 +358,7 @@ Beyond interview prep, this is meant to be a record I can look back on — to se
 | [3701-compute-alternating-sum](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3701-compute-alternating-sum) |
 | [3819-rotate-non-negative-elements](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3819-rotate-non-negative-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3834-merge-adjacent-equal-elements) |
+| [3894-traffic-signal-color](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/shauryapratap1441-collab/Dsa-practice-/tree/master/3959-check-good-integer) |
 ## Heap (Priority Queue)
 |  |
